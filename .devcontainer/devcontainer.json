@@ -1,0 +1,9 @@
+{
+  "name": "Node-RED",
+  "image": "nodered/node-red:latest",
+  "forwardPorts": [1870],
+  "postStartCommand": "mkdir -p /workspaces/data && node-red -v -u /workspaces/data --port 1870",
+  "customizations": {
+    "vscode": { "extensions": ["ms-vsliveshare.vsliveshare"] }
+  }
+}
